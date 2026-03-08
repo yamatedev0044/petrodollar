@@ -3095,7 +3095,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                   className: "flex-1 flex items-center gap-4",
                   children: [
                     (0, t.jsx)(f.default, {
-                      href: "https://x.com/PetroDollarX",
+                      href: "https://x.com/petrodollar_eth",
                       target: "_blank",
                       rel: "noopener noreferrer",
                       className:
@@ -3113,7 +3113,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                       }),
                     }),
                     (0, t.jsx)(f.default, {
-                      href: "https://t.me/XPDPortal",
+                      href: "https://t.me/petrodollar_eth",
                       target: "_blank",
                       rel: "noopener noreferrer",
                       className:
@@ -3277,7 +3277,7 @@ Read more: https://nextjs.org/docs/messages/next-image-unconfigured-localpattern
                   className: "flex items-center justify-center gap-4",
                   children: [
                     (0, t.jsx)(f.default, {
-                      href: "https://x.com/PetroDollarX",
+                      href: "https://x.com/petrodollar_eth",
                       target: "_blank",
                       rel: "noopener noreferrer",
                       className:
